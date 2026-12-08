@@ -1,0 +1,73 @@
+W1204 00:12:21.759000 3032 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]Loading weights:   0%|          | 1/713 [00:00<07:52,  1.51it/s]Loading weights:   0%|          | 3/713 [00:00<02:33,  4.62it/s]Loading weights:   1%|▏         | 9/713 [00:00<00:45, 15.44it/s]Loading weights:   2%|▏         | 15/713 [00:00<00:27, 25.11it/s]Loading weights:   4%|▎         | 25/713 [00:01<00:16, 40.60it/s]Loading weights:   4%|▍         | 31/713 [00:01<00:15, 45.05it/s]Loading weights:   5%|▌         | 37/713 [00:01<00:14, 47.94it/s]Loading weights:   7%|▋         | 47/713 [00:01<00:11, 58.27it/s]Loading weights:   8%|▊         | 55/713 [00:01<00:10, 61.30it/s]Loading weights:   9%|▊         | 62/713 [00:01<00:10, 59.42it/s]Loading weights:  10%|▉         | 70/713 [00:01<00:10, 61.53it/s]Loading weights:  11%|█         | 80/713 [00:01<00:09, 67.06it/s]Loading weights:  12%|█▏        | 87/713 [00:02<00:09, 67.71it/s]Loading weights:  13%|█▎        | 94/713 [00:02<00:09, 61.93it/s]Loading weights:  14%|█▍        | 103/713 [00:02<00:09, 65.60it/s]Loading weights:  16%|█▌        | 113/713 [00:02<00:08, 70.52it/s]Loading weights:  17%|█▋        | 121/713 [00:02<00:08, 69.02it/s]Loading weights:  18%|█▊        | 128/713 [00:02<00:08, 65.37it/s]Loading weights:  19%|█▉        | 136/713 [00:02<00:08, 65.59it/s]Loading weights:  20%|██        | 146/713 [00:02<00:08, 69.85it/s]Loading weights:  21%|██▏       | 153/713 [00:03<00:08, 69.80it/s]Loading weights:  22%|██▏       | 160/713 [00:03<00:08, 62.97it/s]Loading weights:  24%|██▎       | 169/713 [00:03<00:08, 66.40it/s]Loading weights:  25%|██▌       | 179/713 [00:03<00:07, 70.97it/s]Loading weights:  26%|██▌       | 187/713 [00:03<00:07, 70.48it/s]Loading weights:  27%|██▋       | 195/713 [00:03<00:07, 67.74it/s]Loading weights:  28%|██▊       | 202/713 [00:03<00:07, 65.65it/s]Loading weights:  30%|██▉       | 212/713 [00:03<00:07, 70.19it/s]Loading weights:  31%|███       | 220/713 [00:03<00:07, 68.33it/s]Loading weights:  32%|███▏      | 227/713 [00:04<00:07, 64.14it/s]Loading weights:  33%|███▎      | 235/713 [00:04<00:07, 64.52it/s]Loading weights:  34%|███▍      | 245/713 [00:04<00:06, 69.71it/s]Loading weights:  35%|███▌      | 253/713 [00:04<00:06, 69.81it/s]Loading weights:  36%|███▋      | 260/713 [00:04<00:06, 66.07it/s]Loading weights:  38%|███▊      | 268/713 [00:04<00:06, 66.36it/s]Loading weights:  39%|███▉      | 278/713 [00:04<00:06, 71.69it/s]Loading weights:  40%|████      | 286/713 [00:04<00:06, 70.68it/s]Loading weights:  41%|████      | 294/713 [00:05<00:06, 68.62it/s]Loading weights:  42%|████▏     | 301/713 [00:05<00:06, 66.36it/s]Loading weights:  44%|████▎     | 311/713 [00:05<00:05, 71.49it/s]Loading weights:  45%|████▍     | 319/713 [00:05<00:05, 70.42it/s]Loading weights:  46%|████▌     | 327/713 [00:05<00:05, 68.39it/s]Loading weights:  47%|████▋     | 334/713 [00:05<00:05, 66.18it/s]Loading weights:  48%|████▊     | 344/713 [00:05<00:05, 72.01it/s]Loading weights:  49%|████▉     | 352/713 [00:05<00:04, 72.27it/s]Loading weights:  50%|█████     | 360/713 [00:06<00:05, 69.78it/s]Loading weights:  51%|█████▏    | 367/713 [00:06<00:05, 67.38it/s]Loading weights:  53%|█████▎    | 377/713 [00:06<00:04, 72.95it/s]Loading weights:  54%|█████▍    | 385/713 [00:06<00:04, 72.77it/s]Loading weights:  55%|█████▌    | 393/713 [00:06<00:04, 70.40it/s]Loading weights:  61%|██████    | 436/713 [00:06<00:01, 165.58it/s]Loading weights:  70%|██████▉   | 498/713 [00:06<00:00, 287.40it/s]Loading weights:  78%|███████▊  | 558/713 [00:06<00:00, 373.69it/s]Loading weights:  86%|████████▋ | 616/713 [00:06<00:00, 428.80it/s]Loading weights:  94%|█████████▍| 670/713 [00:07<00:00, 456.46it/s]Loading weights: 100%|██████████| 713/713 [00:07<00:00, 98.91it/s] 
+[4/200] exec=1.000 ssim=0.869 (8106.2s/sample)
+[8/200] exec=1.000 ssim=0.900 (4056.9s/sample)
+[12/200] exec=1.000 ssim=0.895 (2707.7s/sample)
+[16/200] exec=1.000 ssim=0.898 (2032.5s/sample)
+[20/200] exec=1.000 ssim=0.903 (1628.4s/sample)
+[24/200] exec=1.000 ssim=0.888 (1361.2s/sample)
+[28/200] exec=1.000 ssim=0.900 (1168.2s/sample)
+[32/200] exec=1.000 ssim=0.901 (1024.2s/sample)
+[36/200] exec=1.000 ssim=0.906 (911.5s/sample)
+[40/200] exec=1.000 ssim=0.909 (822.7s/sample)
+[44/200] exec=1.000 ssim=0.911 (748.8s/sample)
+[48/200] exec=1.000 ssim=0.917 (687.0s/sample)
+[52/200] exec=0.981 ssim=0.901 (636.9s/sample)
+[56/200] exec=0.982 ssim=0.908 (592.0s/sample)
+[60/200] exec=0.983 ssim=0.911 (553.2s/sample)
+[64/200] exec=0.984 ssim=0.913 (519.3s/sample)
+[68/200] exec=0.971 ssim=0.900 (490.9s/sample)
+[72/200] exec=0.972 ssim=0.902 (464.3s/sample)
+[76/200] exec=0.961 ssim=0.889 (441.7s/sample)
+[80/200] exec=0.963 ssim=0.890 (420.2s/sample)
+[84/200] exec=0.964 ssim=0.892 (400.8s/sample)
+[88/200] exec=0.966 ssim=0.895 (383.1s/sample)
+[92/200] exec=0.967 ssim=0.898 (366.8s/sample)
+[96/200] exec=0.958 ssim=0.890 (353.1s/sample)
+[100/200] exec=0.950 ssim=0.879 (339.5s/sample)
+[104/200] exec=0.952 ssim=0.880 (326.9s/sample)
+[108/200] exec=0.954 ssim=0.884 (315.1s/sample)
+[112/200] exec=0.955 ssim=0.886 (304.1s/sample)
+[116/200] exec=0.957 ssim=0.887 (293.9s/sample)
+[120/200] exec=0.958 ssim=0.886 (284.6s/sample)
+[124/200] exec=0.960 ssim=0.889 (275.7s/sample)
+[128/200] exec=0.961 ssim=0.891 (267.2s/sample)
+[132/200] exec=0.962 ssim=0.893 (259.3s/sample)
+[136/200] exec=0.956 ssim=0.887 (252.0s/sample)
+[140/200] exec=0.950 ssim=0.879 (245.7s/sample)
+[144/200] exec=0.951 ssim=0.881 (239.1s/sample)
+[148/200] exec=0.953 ssim=0.884 (232.8s/sample)
+[152/200] exec=0.954 ssim=0.885 (226.8s/sample)
+[156/200] exec=0.949 ssim=0.881 (221.9s/sample)
+[160/200] exec=0.950 ssim=0.882 (216.6s/sample)
+[164/200] exec=0.951 ssim=0.883 (211.5s/sample)
+[168/200] exec=0.952 ssim=0.884 (206.8s/sample)
+[172/200] exec=0.953 ssim=0.886 (202.2s/sample)
+[176/200] exec=0.955 ssim=0.888 (197.8s/sample)
+[180/200] exec=0.956 ssim=0.890 (193.6s/sample)
+[184/200] exec=0.951 ssim=0.886 (190.1s/sample)
+[188/200] exec=0.952 ssim=0.888 (186.2s/sample)
+[192/200] exec=0.953 ssim=0.888 (182.6s/sample)
+[196/200] exec=0.954 ssim=0.889 (179.0s/sample)
+[200/200] exec=0.950 ssim=0.886 (176.1s/sample)
+{
+  "tag": "lora",
+  "split": "test",
+  "n": 200,
+  "adapter": "runs\\qwen3vl4b_lora\\final_adapter",
+  "exec_rate": 0.95,
+  "ssim": 0.886,
+  "type_acc": 0.96,
+  "data_f1": 0.8758,
+  "title_acc": 0.96,
+  "top_errors": [
+    [
+      "SyntaxError",
+      8
+    ],
+    [
+      "ValueError",
+      2
+    ]
+  ]
+}

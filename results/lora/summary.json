@@ -1,0 +1,83 @@
+{
+  "tag": "lora",
+  "split": "test",
+  "n": 200,
+  "adapter": "runs\\qwen3vl4b_lora\\final_adapter",
+  "exec_rate": 0.95,
+  "ssim": 0.886,
+  "type_acc": 0.96,
+  "data_f1": 0.8758,
+  "title_acc": 0.96,
+  "per_type": {
+    "area": {
+      "n": 17,
+      "exec": 1.0,
+      "ssim": 0.9609,
+      "data_f1": 1.0
+    },
+    "bar": {
+      "n": 19,
+      "exec": 1.0,
+      "ssim": 0.909,
+      "data_f1": 1.0
+    },
+    "barh": {
+      "n": 14,
+      "exec": 1.0,
+      "ssim": 0.9983,
+      "data_f1": 1.0
+    },
+    "errorbar": {
+      "n": 26,
+      "exec": 1.0,
+      "ssim": 0.9632,
+      "data_f1": 0.7713
+    },
+    "grouped_bar": {
+      "n": 24,
+      "exec": 1.0,
+      "ssim": 0.9854,
+      "data_f1": 0.9828
+    },
+    "line": {
+      "n": 19,
+      "exec": 0.9474,
+      "ssim": 0.8834,
+      "data_f1": 0.9934
+    },
+    "pie": {
+      "n": 22,
+      "exec": 1.0,
+      "ssim": 0.9022,
+      "data_f1": 0.7174
+    },
+    "scatter": {
+      "n": 19,
+      "exec": 0.5789,
+      "ssim": 0.4912,
+      "data_f1": 0.5638
+    },
+    "stacked_bar": {
+      "n": 17,
+      "exec": 1.0,
+      "ssim": 0.9015,
+      "data_f1": 0.8422
+    },
+    "step": {
+      "n": 23,
+      "exec": 0.9565,
+      "ssim": 0.8532,
+      "data_f1": 0.9493
+    }
+  },
+  "top_errors": [
+    [
+      "SyntaxError",
+      8
+    ],
+    [
+      "ValueError",
+      2
+    ]
+  ]
+}

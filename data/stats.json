@@ -1,0 +1,21 @@
+{
+  "train": 3881,
+  "val": 200,
+  "test": 200,
+  "test_aug": 200,
+  "render_fail": 0,
+  "train_test_leak": 0,
+  "type_dist_train": {
+    "bar": 388,
+    "scatter": 350,
+    "grouped_bar": 372,
+    "step": 395,
+    "stacked_bar": 384,
+    "pie": 379,
+    "line": 442,
+    "area": 378,
+    "barh": 404,
+    "errorbar": 389
+  },
+  "avg_code_chars": 499.1
+}

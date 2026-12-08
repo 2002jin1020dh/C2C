@@ -1,0 +1,6 @@
+﻿[01:07:37] 학습(PID 22412) 종료를 기다리는 중...
+[01:53:58] 학습 프로세스 종료됨.
+[01:54:13] 어댑터 확인됨: runs\qwen3vl4b_lora\final_adapter
+[01:54:13] START eval_lora  ->  logs\eval_lora.log
+[00:11:04] 어댑터 확인됨: runs\qwen3vl4b_lora\final_adapter
+[00:11:04] START eval_lora  ->  logs\eval_lora.log

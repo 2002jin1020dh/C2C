@@ -1,0 +1,42 @@
+[serve] http://127.0.0.1:7860 를 브라우저에서 여세요. 모델은 백그라운드에서 로딩됩니다.
+ * Serving Flask app 'serve'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:7860
+Press CTRL+C to quit
+127.0.0.1 - - [08/Dec/2026 08:24:39] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:24:42] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:24:43] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:24:46] "GET /api/status HTTP/1.1" 200 -
+W1208 08:24:47.238000 10516 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/713 [00:00<?, ?it/s]127.0.0.1 - - [08/Dec/2026 08:24:49] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:24:49] "GET /api/status HTTP/1.1" 200 -
+Loading weights:   0%|          | 1/713 [00:00<10:08,  1.17it/s]Loading weights:   0%|          | 3/713 [00:00<03:06,  3.81it/s]Loading weights:   2%|▏         | 11/713 [00:01<00:43, 16.25it/s]Loading weights:   2%|▏         | 16/713 [00:01<00:31, 22.06it/s]Loading weights:   4%|▎         | 26/713 [00:01<00:18, 36.71it/s]Loading weights:   5%|▌         | 36/713 [00:01<00:13, 49.13it/s]Loading weights:   6%|▌         | 44/713 [00:01<00:12, 54.65it/s]Loading weights:   7%|▋         | 51/713 [00:01<00:12, 55.02it/s]Loading weights:   8%|▊         | 59/713 [00:01<00:11, 57.77it/s]Loading weights:  10%|▉         | 69/713 [00:01<00:09, 65.60it/s]Loading weights:  11%|█         | 77/713 [00:02<00:09, 67.29it/s]Loading weights:  12%|█▏        | 85/713 [00:02<00:09, 64.44it/s]Loading weights:  13%|█▎        | 92/713 [00:02<00:10, 60.89it/s]Loading weights:  14%|█▍        | 102/713 [00:02<00:09, 65.73it/s]Loading weights:  15%|█▌        | 109/713 [00:02<00:09, 66.28it/s]Loading weights:  16%|█▋        | 116/713 [00:02<00:09, 59.80it/s]Loading weights:  18%|█▊        | 125/713 [00:02<00:09, 63.64it/s]Loading weights:  19%|█▉        | 135/713 [00:02<00:08, 68.06it/s]Loading weights:  20%|█▉        | 142/713 [00:03<00:08, 67.86it/s]Loading weights:  21%|██        | 149/713 [00:03<00:09, 60.46it/s]Loading weights:  22%|██▏       | 158/713 [00:03<00:08, 63.32it/s]Loading weights:  24%|██▎       | 168/713 [00:03<00:08, 66.49it/s]Loading weights:  25%|██▍       | 175/713 [00:03<00:08, 65.06it/s]Loading weights:  26%|██▌       | 182/713 [00:03<00:09, 58.64it/s]127.0.0.1 - - [08/Dec/2026 08:24:52] "GET /api/status HTTP/1.1" 200 -
+Loading weights:  27%|██▋       | 191/713 [00:03<00:08, 60.98it/s]Loading weights:  28%|██▊       | 201/713 [00:03<00:07, 65.23it/s]Loading weights:  29%|██▉       | 208/713 [00:04<00:07, 64.20it/s]Loading weights:  30%|███       | 215/713 [00:04<00:08, 56.78it/s]Loading weights:  31%|███▏      | 224/713 [00:04<00:08, 60.68it/s]Loading weights:  33%|███▎      | 234/713 [00:04<00:07, 65.50it/s]Loading weights:  34%|███▍      | 241/713 [00:04<00:07, 66.28it/s]Loading weights:  35%|███▍      | 248/713 [00:04<00:07, 59.50it/s]127.0.0.1 - - [08/Dec/2026 08:24:53] "GET /api/status HTTP/1.1" 200 -
+Loading weights:  36%|███▌      | 257/713 [00:04<00:07, 61.73it/s]Loading weights:  37%|███▋      | 267/713 [00:05<00:06, 65.37it/s]Loading weights:  38%|███▊      | 274/713 [00:05<00:06, 66.24it/s]Loading weights:  39%|███▉      | 281/713 [00:05<00:07, 59.98it/s]Loading weights:  41%|████      | 290/713 [00:05<00:06, 63.03it/s]Loading weights:  42%|████▏     | 300/713 [00:05<00:06, 67.23it/s]Loading weights:  43%|████▎     | 307/713 [00:05<00:06, 67.41it/s]Loading weights:  44%|████▍     | 314/713 [00:05<00:06, 60.23it/s]Loading weights:  45%|████▌     | 323/713 [00:05<00:06, 63.47it/s]Loading weights:  47%|████▋     | 333/713 [00:06<00:05, 68.43it/s]Loading weights:  48%|████▊     | 340/713 [00:06<00:05, 68.45it/s]Loading weights:  49%|████▊     | 347/713 [00:06<00:06, 60.49it/s]Loading weights:  50%|████▉     | 356/713 [00:06<00:05, 62.48it/s]Loading weights:  51%|█████▏    | 366/713 [00:06<00:05, 65.70it/s]Loading weights:  52%|█████▏    | 373/713 [00:06<00:05, 65.16it/s]Loading weights:  53%|█████▎    | 380/713 [00:06<00:05, 58.20it/s]Loading weights:  55%|█████▍    | 389/713 [00:06<00:05, 60.98it/s]127.0.0.1 - - [08/Dec/2026 08:24:55] "GET /api/status HTTP/1.1" 200 -
+Loading weights:  57%|█████▋    | 404/713 [00:07<00:03, 81.32it/s]Loading weights:  63%|██████▎   | 452/713 [00:07<00:01, 179.87it/s]Loading weights:  70%|███████   | 502/713 [00:07<00:00, 258.72it/s]Loading weights:  78%|███████▊  | 558/713 [00:07<00:00, 335.72it/s]Loading weights:  85%|████████▌ | 608/713 [00:07<00:00, 374.79it/s]Loading weights:  92%|█████████▏| 658/713 [00:07<00:00, 400.80it/s]Loading weights:  98%|█████████▊| 700/713 [00:07<00:00, 315.72it/s]Loading weights: 100%|██████████| 713/713 [00:07<00:00, 90.31it/s] 
+127.0.0.1 - - [08/Dec/2026 08:24:57] "GET /api/status HTTP/1.1" 200 -
+[serve] 모델 준비 완료. 브라우저를 여세요.
+127.0.0.1 - - [08/Dec/2026 08:24:58] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:24:58] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:25:01] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:25:07] "POST /api/run HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:25:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:25:49] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:25:49] "GET /api/samples HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:25:52] "POST /api/run HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:26:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:26:48] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:26:48] "GET /api/samples HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:27:04] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:27:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:27:24] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:27:24] "GET /api/samples HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:27:25] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [08/Dec/2026 08:27:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:27:36] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:27:36] "GET /api/samples HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:27:36] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [08/Dec/2026 08:27:57] "POST /api/run HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:29:48] "POST /api/run HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 08:35:43] "POST /api/run HTTP/1.1" 200 -

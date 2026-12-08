@@ -1,0 +1,11 @@
+torch>=2.4
+torchvision            # 없으면 Qwen3-VL 프로세서 로드 실패
+transformers>=4.57     # Qwen3-VL 지원 버전 (5.x에서도 동작 확인)
+peft>=0.13
+accelerate>=1.0
+bitsandbytes>=0.44     # 4bit QLoRA (CUDA 필요)
+matplotlib
+numpy
+pillow
+scikit-image
+tqdm

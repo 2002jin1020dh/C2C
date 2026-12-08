@@ -1,0 +1,6 @@
+[1/5] eval lora (test)        
+[2/5] eval lora_aug (test_aug) 
+[3/5] compare (clean)          
+[4/5] compare (degraded)       
+[5/5] summary                  
+[DONE] all steps finished - see logs\DONE.md 
