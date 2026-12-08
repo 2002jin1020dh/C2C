@@ -34,3 +34,6 @@ make_arch.py
 make_fig_extra.py
 make_slide_figs.py
 figures/
+
+# 시연 대본
+시연_대본.txt

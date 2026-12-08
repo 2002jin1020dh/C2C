@@ -39,7 +39,7 @@ h1 small{font-weight:400;color:var(--ink-soft);font-size:14px;margin-left:10px}
 .dot.load{background:var(--lora-c);animation:pulse 1.1s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
 
-.panel{background:var(--card);border:1px solid var(--rule);border-radius:7px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:7px;min-width:0}
 .panel-h{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;
   color:var(--ink-soft);padding:10px 14px;border-bottom:1px solid var(--rule);
   display:flex;justify-content:space-between;align-items:center;gap:10px}
@@ -85,12 +85,14 @@ label.cb{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--in
 @media (max-width:760px){.sep{display:none}.pipe{gap:8px 16px}}
 
 /* 결과 2단 */
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.col{min-width:0}
+.codebox,.shot{min-width:0}
 @media (max-width:980px){.cols{grid-template-columns:1fr}}
 .cols.single{grid-template-columns:1fr}
 .col[hidden]{display:none}
 .col.base .panel-h{color:var(--base-c)} .col.lora .panel-h{color:var(--lora-c)}
-.col .tag{font-weight:600;letter-spacing:.08em}
+.col .tag{font-weight:600;letter-spacing:.08em;white-space:nowrap}
 .timing{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
 .codebox{position:relative;max-height:320px;overflow:auto;border-bottom:1px solid var(--rule)}
 pre{margin:0;padding:12px 14px;font-family:var(--font-mono);font-size:12px;line-height:1.6;
@@ -101,7 +103,9 @@ pre{margin:0;padding:12px 14px;font-family:var(--font-mono);font-size:12px;line-
 .shot img{width:100%;height:auto;display:block;border:1px solid var(--rule);border-radius:4px;background:#fff}
 .ph{aspect-ratio:4/3;border:1px dashed var(--rule);border-radius:4px;display:grid;place-items:center;
   color:var(--ink-soft);font-size:13px;text-align:center;padding:14px}
-.ph.fail{border-color:var(--bad);color:var(--bad);font-family:var(--font-mono);font-size:12px;
+.ph.fail{aspect-ratio:auto;min-height:120px;max-height:300px;overflow:auto;
+  place-items:start stretch;text-align:left;
+  border-color:var(--bad);color:var(--bad);font-family:var(--font-mono);font-size:12px;
   background:color-mix(in srgb,var(--bad) 7%,transparent);overflow-wrap:anywhere}
 .mrow{display:flex;flex-wrap:wrap;gap:6px}
 .m{font-family:var(--font-mono);font-size:11.5px;border:1px solid var(--rule);border-radius:3px;
